@@ -19,6 +19,7 @@ Solving problems on leetcode
 | [0053-maximum-subarray](https://github.com/987chinmoy-hash/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/987chinmoy-hash/Leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0056-merge-intervals](https://github.com/987chinmoy-hash/Leetcode/tree/main/0056-merge-intervals/) | Medium |
+| [0057-insert-interval](https://github.com/987chinmoy-hash/Leetcode/tree/main/0057-insert-interval/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/987chinmoy-hash/Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/987chinmoy-hash/Leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/987chinmoy-hash/Leetcode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
