@@ -48,6 +48,7 @@ Solving problems on leetcode
 | [0645-set-mismatch](https://github.com/987chinmoy-hash/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [0704-binary-search](https://github.com/987chinmoy-hash/Leetcode/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/987chinmoy-hash/Leetcode/tree/main/0875-koko-eating-bananas/) | Medium |
+| [0905-sort-array-by-parity](https://github.com/987chinmoy-hash/Leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/987chinmoy-hash/Leetcode/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1046-last-stone-weight](https://github.com/987chinmoy-hash/Leetcode/tree/main/1046-last-stone-weight/) | Easy |
 | [1051-height-checker](https://github.com/987chinmoy-hash/Leetcode/tree/main/1051-height-checker/) | Easy |
@@ -97,6 +98,7 @@ Solving problems on leetcode
 | [0349-intersection-of-two-arrays](https://github.com/987chinmoy-hash/Leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0414-third-maximum-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/0414-third-maximum-number/) | Easy |
 | [0645-set-mismatch](https://github.com/987chinmoy-hash/Leetcode/tree/main/0645-set-mismatch/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/987chinmoy-hash/Leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1051-height-checker](https://github.com/987chinmoy-hash/Leetcode/tree/main/1051-height-checker/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1552-magnetic-force-between-two-balls](https://github.com/987chinmoy-hash/Leetcode/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
@@ -121,6 +123,7 @@ Solving problems on leetcode
 | [0088-merge-sorted-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/987chinmoy-hash/Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/987chinmoy-hash/Leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/987chinmoy-hash/Leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/987chinmoy-hash/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
