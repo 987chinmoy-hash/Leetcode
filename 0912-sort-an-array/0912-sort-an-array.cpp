@@ -1,36 +1,45 @@
 class Solution {
 public:
-    int fun(vector<int>& nums, int low , int high){
-        int pivot = nums[low];
-        int i=low, j=high;
-
-        while(i<j){
-            while(nums[i]<=pivot && i<=high-1){
-                i++;
+    void merge(vector<int>& nums, int low , int mid,int high){
+        vector<int> temp;
+        int left = low ,right = mid+1;
+        while(left<=mid && right<=high){
+            if(nums[left]<=nums[right]){
+                temp.push_back(nums[left]);
+                left++;
             }
-            while(nums[j]>=pivot && j>=low+1){
-                j--;
-            }
-            
-            if(i<j) swap(nums[i],nums[j]);
+            else{
+                temp.push_back(nums[right]);
+                right++;
 
+            }
         }
-        swap(nums[low],nums[j]);
-        return j;;
+        while(left<=mid){
+            temp.push_back(nums[left]);
+            left++;
+        }
+        while(right<=high){
+            temp.push_back(nums[right]);
+            right++;
+        }
+        for(int i=low;i<=high;i++){
+            nums[i]= temp[i-low];
+        }
+
   
     }
-    void qs(vector<int>& nums, int low , int high){
-        if(low<high){
-            int pindex= fun(nums,low,high);
-            int left = pindex, right = pindex;
-            while (left > low && nums[left - 1] == nums[pindex]) left--;
-            while (right < high && nums[right + 1] == nums[pindex]) right++;
-            qs(nums,low,left-1);
-            qs(nums,right+1,high);
-        }
+    void mergesort(vector<int>& nums, int low , int high){
+        if(low>=high) return;
+
+        int mid =(low+high)/2;
+        mergesort(nums,low,mid);
+        mergesort(nums,mid+1,high);
+        merge(nums,low,mid,high);
+        
+        
     }
     vector<int> sortArray(vector<int>& nums) {
-        qs(nums,0, nums.size()-1);
+        mergesort(nums,0, nums.size()-1);
         return nums;
     }
 };
