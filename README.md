@@ -10,6 +10,7 @@ Solving problems on leetcode
 | [0004-median-of-two-sorted-arrays](https://github.com/987chinmoy-hash/Leetcode/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0015-3sum](https://github.com/987chinmoy-hash/Leetcode/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/987chinmoy-hash/Leetcode/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/987chinmoy-hash/Leetcode/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/987chinmoy-hash/Leetcode/tree/main/0027-remove-element/) | Easy |
 | [0031-next-permutation](https://github.com/987chinmoy-hash/Leetcode/tree/main/0031-next-permutation/) | Medium |
@@ -97,6 +98,7 @@ Solving problems on leetcode
 | ------- | ------- |
 | [0015-3sum](https://github.com/987chinmoy-hash/Leetcode/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/987chinmoy-hash/Leetcode/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/987chinmoy-hash/Leetcode/tree/main/0018-4sum/) | Medium |
 | [0056-merge-intervals](https://github.com/987chinmoy-hash/Leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0088-merge-sorted-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
@@ -130,6 +132,7 @@ Solving problems on leetcode
 | ------- | ------- |
 | [0015-3sum](https://github.com/987chinmoy-hash/Leetcode/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/987chinmoy-hash/Leetcode/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/987chinmoy-hash/Leetcode/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/987chinmoy-hash/Leetcode/tree/main/0027-remove-element/) | Easy |
 | [0031-next-permutation](https://github.com/987chinmoy-hash/Leetcode/tree/main/0031-next-permutation/) | Medium |
