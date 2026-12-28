@@ -40,6 +40,7 @@ Solving problems on leetcode
 | [0217-contains-duplicate](https://github.com/987chinmoy-hash/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/987chinmoy-hash/Leetcode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0268-missing-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/0268-missing-number/) | Easy |
+| [0274-h-index](https://github.com/987chinmoy-hash/Leetcode/tree/main/0274-h-index/) | Medium |
 | [0283-move-zeroes](https://github.com/987chinmoy-hash/Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/987chinmoy-hash/Leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/987chinmoy-hash/Leetcode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
@@ -113,6 +114,7 @@ Solving problems on leetcode
 | [0215-kth-largest-element-in-an-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/987chinmoy-hash/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/0268-missing-number/) | Easy |
+| [0274-h-index](https://github.com/987chinmoy-hash/Leetcode/tree/main/0274-h-index/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/987chinmoy-hash/Leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/987chinmoy-hash/Leetcode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0414-third-maximum-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/0414-third-maximum-number/) | Easy |
@@ -274,6 +276,7 @@ Solving problems on leetcode
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0274-h-index](https://github.com/987chinmoy-hash/Leetcode/tree/main/0274-h-index/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/987chinmoy-hash/Leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0912-sort-an-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0912-sort-an-array/) | Medium |
 | [1051-height-checker](https://github.com/987chinmoy-hash/Leetcode/tree/main/1051-height-checker/) | Easy |
