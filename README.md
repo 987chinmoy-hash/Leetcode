@@ -75,6 +75,7 @@ Solving problems on leetcode
 | [1901-find-a-peak-element-ii](https://github.com/987chinmoy-hash/Leetcode/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/987chinmoy-hash/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [2343-query-kth-smallest-trimmed-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/987chinmoy-hash/Leetcode/tree/main/2643-row-with-maximum-ones/) | Easy |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/987chinmoy-hash/Leetcode/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 ## Hash Table
@@ -104,6 +105,7 @@ Solving problems on leetcode
 | [0493-reverse-pairs](https://github.com/987chinmoy-hash/Leetcode/tree/main/0493-reverse-pairs/) | Hard |
 | [0912-sort-an-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0912-sort-an-array/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/987chinmoy-hash/Leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [2343-query-kth-smallest-trimmed-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -133,6 +135,7 @@ Solving problems on leetcode
 | [1552-magnetic-force-between-two-balls](https://github.com/987chinmoy-hash/Leetcode/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/987chinmoy-hash/Leetcode/tree/main/1637-widest-vertical-area-between-two-points-containing-no-points/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2343-query-kth-smallest-trimmed-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -142,11 +145,13 @@ Solving problems on leetcode
 | [0973-k-closest-points-to-origin](https://github.com/987chinmoy-hash/Leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/987chinmoy-hash/Leetcode/tree/main/1046-last-stone-weight/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [2343-query-kth-smallest-trimmed-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/987chinmoy-hash/Leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [2343-query-kth-smallest-trimmed-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -302,6 +307,7 @@ Solving problems on leetcode
 | ------- | ------- |
 | [0164-maximum-gap](https://github.com/987chinmoy-hash/Leetcode/tree/main/0164-maximum-gap/) | Medium |
 | [0912-sort-an-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0912-sort-an-array/) | Medium |
+| [2343-query-kth-smallest-trimmed-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -318,6 +324,7 @@ Solving problems on leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/987chinmoy-hash/Leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [2343-query-kth-smallest-trimmed-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
