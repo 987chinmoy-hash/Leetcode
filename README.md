@@ -36,6 +36,7 @@ Solving problems on leetcode
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/987chinmoy-hash/Leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0162-find-peak-element](https://github.com/987chinmoy-hash/Leetcode/tree/main/0162-find-peak-element/) | Medium |
+| [0164-maximum-gap](https://github.com/987chinmoy-hash/Leetcode/tree/main/0164-maximum-gap/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/987chinmoy-hash/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/987chinmoy-hash/Leetcode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
@@ -112,6 +113,7 @@ Solving problems on leetcode
 | [0047-permutations-ii](https://github.com/987chinmoy-hash/Leetcode/tree/main/0047-permutations-ii/) | Medium |
 | [0056-merge-intervals](https://github.com/987chinmoy-hash/Leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0088-merge-sorted-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
+| [0164-maximum-gap](https://github.com/987chinmoy-hash/Leetcode/tree/main/0164-maximum-gap/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/987chinmoy-hash/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/0268-missing-number/) | Easy |
@@ -292,11 +294,13 @@ Solving problems on leetcode
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0164-maximum-gap](https://github.com/987chinmoy-hash/Leetcode/tree/main/0164-maximum-gap/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/987chinmoy-hash/Leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0912-sort-an-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0912-sort-an-array/) | Medium |
 ## Radix Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0164-maximum-gap](https://github.com/987chinmoy-hash/Leetcode/tree/main/0164-maximum-gap/) | Medium |
 | [0912-sort-an-array](https://github.com/987chinmoy-hash/Leetcode/tree/main/0912-sort-an-array/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
@@ -314,4 +318,8 @@ Solving problems on leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/987chinmoy-hash/Leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
+## Pigeonhole Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0164-maximum-gap](https://github.com/987chinmoy-hash/Leetcode/tree/main/0164-maximum-gap/) | Medium |
 <!---LeetCode Topics End-->
