@@ -326,6 +326,7 @@ Solving problems on leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/987chinmoy-hash/Leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [1021-remove-outermost-parentheses](https://github.com/987chinmoy-hash/Leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
@@ -335,4 +336,12 @@ Solving problems on leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/987chinmoy-hash/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1021-remove-outermost-parentheses](https://github.com/987chinmoy-hash/Leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1021-remove-outermost-parentheses](https://github.com/987chinmoy-hash/Leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 <!---LeetCode Topics End-->
