@@ -2,16 +2,16 @@ class Solution {
 public:
     string removeOuterParentheses(string s) {
         string ans = "";
-        stack<char> st;
+        int count =0;
         for (char ch : s) {
             if(ch == ')'){
-                st.pop();
+                count--;
             }
-            if(!st.empty()){
+            if(count>0){
                 ans +=ch;
             }
-            if(ch == '('){
-                st.push(ch);
+            if(ch =='('){
+                count++;
             }
             
         }
