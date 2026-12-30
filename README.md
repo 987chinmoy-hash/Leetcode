@@ -208,6 +208,7 @@ Solving problems on leetcode
 | [0268-missing-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/987chinmoy-hash/Leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/987chinmoy-hash/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [1903-largest-odd-number-in-string](https://github.com/987chinmoy-hash/Leetcode/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -287,6 +288,7 @@ Solving problems on leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0410-split-array-largest-sum](https://github.com/987chinmoy-hash/Leetcode/tree/main/0410-split-array-largest-sum/) | Hard |
+| [1903-largest-odd-number-in-string](https://github.com/987chinmoy-hash/Leetcode/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -333,6 +335,7 @@ Solving problems on leetcode
 | [0451-sort-characters-by-frequency](https://github.com/987chinmoy-hash/Leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/987chinmoy-hash/Leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/987chinmoy-hash/Leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [1903-largest-odd-number-in-string](https://github.com/987chinmoy-hash/Leetcode/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
