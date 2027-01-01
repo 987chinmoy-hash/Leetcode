@@ -338,6 +338,7 @@ Solving problems on leetcode
 | [0205-isomorphic-strings](https://github.com/987chinmoy-hash/Leetcode/tree/main/0205-isomorphic-strings/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/987chinmoy-hash/Leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/987chinmoy-hash/Leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
+| [0796-rotate-string](https://github.com/987chinmoy-hash/Leetcode/tree/main/0796-rotate-string/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/987chinmoy-hash/Leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/987chinmoy-hash/Leetcode/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/987chinmoy-hash/Leetcode/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
@@ -361,4 +362,8 @@ Solving problems on leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/987chinmoy-hash/Leetcode/tree/main/0014-longest-common-prefix/) | Easy |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0796-rotate-string](https://github.com/987chinmoy-hash/Leetcode/tree/main/0796-rotate-string/) | Easy |
 <!---LeetCode Topics End-->
